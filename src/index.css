@@ -4,72 +4,189 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 240 10% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 240 10% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 3.9%;
-    --primary: 240 5.9% 10%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 240 4.8% 95.9%;
-    --secondary-foreground: 240 5.9% 10%;
-    --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
-    --accent: 240 4.8% 95.9%;
-    --accent-foreground: 240 5.9% 10%;
+    --cream: #F4ECDE;
+    --cream-2: #EFE5D3;
+    --parchment: #E8DCC4;
+    --ink: #1E1A14;
+    --ink-soft: #3A3127;
+    --moss: #2D4A2F;
+    --moss-deep: #1B3220;
+    --moss-rich: #2A4530;
+    --terra: #C26A3A;
+    --terra-deep: #9E4E26;
+    --terra-bright: #D17742;
+    --clay: #D89570;
+    --rose: #DCA89A;
+    --sand: #C7B292;
+    --line: rgba(45,74,47,0.18);
+    --line-soft: rgba(45,74,47,0.09);
+    --shadow: 0 30px 60px -30px rgba(27,50,32,0.30);
+
+    --heading: var(--moss-deep);
+    --heading-soft: var(--moss);
+
+    --serif: "Fraunces", "Times New Roman", serif;
+    --italic: "Instrument Serif", "Fraunces", serif;
+    --sans: "Instrument Sans", "Helvetica Neue", sans-serif;
+
+    --background: 43 33% 91%;
+    --foreground: 30 17% 10%;
+    --card: 43 33% 91%;
+    --card-foreground: 30 17% 10%;
+    --popover: 43 33% 91%;
+    --popover-foreground: 30 17% 10%;
+    --primary: 136 25% 24%;
+    --primary-foreground: 43 33% 91%;
+    --secondary: 40 22% 86%;
+    --secondary-foreground: 30 17% 10%;
+    --muted: 40 22% 86%;
+    --muted-foreground: 30 17% 20%;
+    --accent: 22 50% 50%;
+    --accent-foreground: 43 33% 91%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 90%;
-    --input: 240 5.9% 90%;
-    --ring: 240 5.9% 10%;
-    --radius: 0.625rem;
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --border: 136 25% 24% / 0.18;
+    --input: 136 25% 24% / 0.18;
+    --ring: 22 50% 50%;
+    --radius: 0.25rem;
   }
 
-  .dark {
-    --background: 240 10% 3.9%;
-    --foreground: 0 0% 98%;
-    --card: 240 10% 3.9%;
-    --card-foreground: 0 0% 98%;
-    --popover: 240 10% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 0 0% 98%;
-    --primary-foreground: 240 5.9% 10%;
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    --accent: 240 3.7% 15.9%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 240 4.9% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+    font-size: 17px;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: inherit;
+  }
+}
+
+@layer components {
+  .container-site {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 36px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Reveal animation */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1);
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Section numbering */
+  .section-num {
+    font-family: var(--italic);
+    font-style: italic;
+    color: var(--terra-deep);
+    font-size: 18px;
+    display: inline-block;
+  }
+
+  /* Eyebrow */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--terra-deep);
+  }
+  .eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 1px;
+    background: var(--terra);
+  }
+
+  /* Background grain overlay */
+  .bg-grain::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/></svg>");
+    opacity: 0.06;
+    mix-blend-mode: multiply;
+    z-index: 1;
+  }
+
+  /* Page slide animations - smooth side-to-side transition */
+  .page-slide-wrapper {
+    position: relative;
+    overflow-x: hidden;
+  }
+  .page-slide-content {
+    will-change: transform, opacity;
+  }
+  .page-slide-content.page-slide-out {
+    animation: pageSlideOut 350ms cubic-bezier(0.55, 0, 0.1, 1) forwards;
+  }
+  .page-slide-content.page-slide-in {
+    animation: pageSlideIn 400ms cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  @keyframes pageSlideOut {
+    0% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(-30%);
+      opacity: 0;
+    }
+  }
+
+  @keyframes pageSlideIn {
+    0% {
+      transform: translateX(30%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
   }
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
-  body {
-    @apply bg-background text-foreground;
+  @media (max-width: 560px) {
+    .container-site {
+      padding: 0 22px;
+    }
   }
 }

@@ -48,6 +48,23 @@ module.exports = {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        cream: "#F4ECDE",
+        "cream-2": "#EFE5D3",
+        parchment: "#E8DCC4",
+        ink: "#1E1A14",
+        "ink-soft": "#3A3127",
+        moss: "#2D4A2F",
+        "moss-deep": "#1B3220",
+        terra: "#C26A3A",
+        "terra-deep": "#9E4E26",
+        clay: "#D89570",
+        rose: "#DCA89A",
+        sand: "#C7B292",
+      },
+      fontFamily: {
+        serif: ['"Fraunces"', '"Times New Roman"', 'serif'],
+        italic: ['"Instrument Serif"', '"Fraunces"', 'serif'],
+        sans: ['"Instrument Sans"', '"Helvetica Neue"', 'sans-serif'],
       },
       borderRadius: {
         xl: "calc(var(--radius) + 4px)",
@@ -58,6 +75,7 @@ module.exports = {
       },
       boxShadow: {
         xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        "site": "0 30px 60px -30px rgba(27,50,32,0.30)",
       },
       keyframes: {
         "accordion-down": {
@@ -72,11 +90,29 @@ module.exports = {
           "0%,70%,100%": { opacity: "1" },
           "20%,50%": { opacity: "0" },
         },
+        "drift": {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-12px)" },
+        },
+        "avail-pulse": {
+          "0%": { boxShadow: "0 0 0 0 rgba(178,106,62,0.5)" },
+          "70%": { boxShadow: "0 0 0 12px rgba(178,106,62,0)" },
+          "100%": { boxShadow: "0 0 0 0 rgba(178,106,62,0)" },
+        },
+        "pulse-line": {
+          "0%, 100%": { opacity: "0.3", transform: "scaleY(0.8)" },
+          "50%": { opacity: "1", transform: "scaleY(1)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         "caret-blink": "caret-blink 1.25s ease-out infinite",
+        "drift": "drift 7s ease-in-out infinite",
+        "drift-reverse": "drift 9s ease-in-out infinite reverse",
+        "drift-slow": "drift 11s ease-in-out infinite",
+        "avail-pulse": "avail-pulse 2.4s ease-in-out infinite",
+        "pulse-line": "pulse-line 2.4s ease-in-out infinite",
       },
     },
   },
