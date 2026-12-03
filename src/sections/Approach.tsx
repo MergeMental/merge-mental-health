@@ -22,7 +22,7 @@ const methods = [
   {
     num: 'v.',
     title: 'Mindfulness, Breathwork & Self-Compassion',
-    description: 'Foundational practices for nervous system regulation, emotional resilience, and reconnecting with the present moment — woven into every session as supportive resources, not prescriptions.',
+    description: 'Foundational practices for nervous system regulation, emotional resilience, and reconnecting with the present moment — woven into sessions as supportive resources, not prescriptions.',
   },
 ];
 
