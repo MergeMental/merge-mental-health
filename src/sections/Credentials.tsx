@@ -20,7 +20,7 @@ const columns = [
       'Certified TIST Therapist (Janina Fisher\'s Parts Work)',
       'Certified EMDR & Flash Technique Therapist',
       'Integrated EMDR + IFS Trained Practitioner',
-      'IFS-Informed Trained',
+      'IFS-Informed Practitioner',
       'Polyvagal Certificate &middot; Polyvagal Institute (Dr. Stephen Porges)',
       'Certified Safe + Sound Protocol Practitioner (SSP)',
       'Certified Rest + Restore Protocol Practitioner (RRP)',
