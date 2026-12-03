@@ -51,7 +51,7 @@ export default function Somatic() {
               </em>
             </h2>
             <p className="text-[17px] mb-4" style={{ color: 'var(--ink-soft)', lineHeight: 1.7 }}>
-              When we experience overwhelming events, the body can remain stuck in patterns of tension, hypervigilance, or shutdown long after the experience has passed. Somatic therapy works{' '}
+              When we experience overwhelming events, the body can become conditioned to patterns of tension, hypervigilance, or shutdown long after the experience has passed. Somatic therapy works{' '}
               <em className="font-italic" style={{ color: 'var(--terra-deep)' }}>with</em>{' '}
               the body rather than around it — because the nervous system is where trauma actually lives.
             </p>
