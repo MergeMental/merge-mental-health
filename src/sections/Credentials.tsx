@@ -31,7 +31,7 @@ const columns = [
       'Havening Practitioner',
       'Registered Yoga Teacher',
       'Reiki Master',
-      'Sound Healing Academy &middot; Crystal Bowls',
+      'Sound Healing Academy &middot; Crystal Bowls, Level I',
     ],
   },
 ];
