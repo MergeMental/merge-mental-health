@@ -48,11 +48,11 @@ export default function Hero() {
               className="text-[19px] leading-relaxed mb-10 max-w-[480px]"
               style={{ color: 'var(--ink-soft)' }}
             >
-              A holistic, body-based therapy practice where healing is{' '}
+              A holistic mind-body therapy practice where healing is{' '}
               <em className="font-italic font-normal" style={{ color: 'var(--terra-deep)' }}>
                 embodied
               </em>{' '}
-              — integrating somatic work, nervous system regulation, and mind-body practices to help you come home to yourself.
+              — integrating somatic work, nervous system regulation, and body-based practices to help you come home to yourself.
             </p>
 
             <div className="flex gap-4 flex-wrap mb-16">
