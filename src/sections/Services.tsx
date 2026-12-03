@@ -1,5 +1,6 @@
 const clientServices = [
   { title: 'Individual Therapy', description: 'One-on-one trauma-informed therapy integrating EMDR, parts work, somatic practices, and nervous system regulation. In-person and virtual sessions available.' },
+  { title: 'Mind-Body Therapy', description: 'An integrative mind-body practice weaving somatic awareness, breathwork, mindfulness, and gentle movement to help you reconnect with your body, soften protective patterns, and support lasting regulation and healing.' },
   { title: 'Safe & Sound Protocol', description: 'A gentle, listening-based intervention developed from Polyvagal Theory to support nervous system regulation, social engagement, co-regulation, and a greater sense of internal safety.', link: 'https://www.whatisthessp.com/' },
   { title: 'Couples Counseling', description: 'Relational therapy that brings trauma-informed and attachment-based approaches to working through ruptures, communication patterns, and reconnection.' },
   { title: 'Group Therapy', description: 'Small-group experiences that combine education, somatic practice, and co-regulated community — particularly powerful for relational healing.' },
