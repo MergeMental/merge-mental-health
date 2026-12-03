@@ -10,8 +10,8 @@ const columns = [
   {
     title: 'Education',
     items: [
-      '<strong>M.S.W., Columbia University</strong><br/>Advanced Clinical Social Work Practice &middot; Mental Health, Health, and Disabilities',
-      '<strong>B.A., Rutgers University</strong><br/>Psychology & Women\'s Studies',
+      '<strong>Columbia University</strong><br/>M.S.S.W., Master of Science in Social Work &middot; Advanced Clinical Social Work Practice &middot; Mental Health, Health, and Disabilities',
+      '<strong>Rutgers University</strong><br/>B.A., Bachelor of Art &middot; Psychology & Women\'s Studies',
     ],
   },
   {
