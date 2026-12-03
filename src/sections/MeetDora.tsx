@@ -54,7 +54,7 @@ export default function MeetDora({ showHeader = true }: MeetDoraProps) {
                   }}
                 />
                 <img
-                  src="/portrait.jpg"
+                  src={`${import.meta.env.BASE_URL}portrait.jpg`}
                   alt="Dora Damico, LCSW"
                   className="w-full h-auto block relative"
                   style={{ objectFit: 'cover', zIndex: 1 }}

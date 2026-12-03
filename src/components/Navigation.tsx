@@ -40,7 +40,7 @@ export default function Navigation() {
         {/* Brand */}
         <Link to="/" className="flex items-center gap-3 shrink-0" aria-label="Merge Mental Health home">
           <img
-            src="/logo-nav.png"
+            src={`${import.meta.env.BASE_URL}logo-nav.png`}
             alt="Merge Mental Health"
             className="w-[36px] h-[36px] flex-shrink-0"
             style={{ objectFit: 'contain' }}

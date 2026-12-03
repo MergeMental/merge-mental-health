@@ -15,7 +15,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <img
-                src="/logo-nav.png"
+                src={`${import.meta.env.BASE_URL}logo-nav.png`}
                 alt="Merge Mental Health"
                 className="w-[32px] h-[32px]"
                 style={{ objectFit: 'contain', opacity: 0.9 }}
