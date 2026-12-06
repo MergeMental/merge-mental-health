@@ -16,7 +16,7 @@ export default function CertificationBadges() {
       {badges.map((b) => (
         <div
           key={b.src}
-          className="w-[112px] h-[112px] lg:w-[132px] lg:h-[132px] rounded-full flex items-center justify-center transition-transform duration-300 hover:-translate-y-1"
+          className="w-[134px] h-[134px] lg:w-[158px] lg:h-[158px] rounded-full flex items-center justify-center transition-transform duration-300 hover:-translate-y-1"
           style={{
             background: '#fff',
             border: '1px solid var(--line)',
