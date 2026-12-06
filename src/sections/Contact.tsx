@@ -1,3 +1,5 @@
+import CertificationBadges from '../components/CertificationBadges';
+
 export default function Contact() {
   return (
     <section
@@ -131,6 +133,10 @@ export default function Contact() {
           >
             Learn More About the Approach
           </a>
+        </div>
+
+        <div className="mt-14">
+          <CertificationBadges />
         </div>
 
         <p

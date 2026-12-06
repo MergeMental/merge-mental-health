@@ -1,6 +1,7 @@
 import PageLayout from '../components/PageLayout';
 import FAQ from '../sections/FAQ';
 import CrisisResources from '../sections/CrisisResources';
+import CertificationBadges from '../components/CertificationBadges';
 
 export default function FAQPage() {
   return (
@@ -30,6 +31,9 @@ export default function FAQPage() {
       </div>
       <FAQ showHeader={false} />
       <CrisisResources />
+      <div className="py-16 lg:py-20">
+        <CertificationBadges />
+      </div>
     </PageLayout>
   );
 }

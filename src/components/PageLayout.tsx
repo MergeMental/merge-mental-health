@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router';
 import CrisisBar from './CrisisBar';
 import Navigation from './Navigation';
 import Footer from './Footer';
+import CertificationBadges from './CertificationBadges';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
 interface PageLayoutProps {
@@ -101,6 +102,9 @@ function ContactCta() {
           >
             Read the FAQ
           </Link>
+        </div>
+        <div className="mt-14 lg:mt-16">
+          <CertificationBadges />
         </div>
       </div>
     </section>
