@@ -10,13 +10,13 @@ const badges = [
 export default function CertificationBadges() {
   return (
     <div
-      className="reveal flex flex-wrap justify-center items-center gap-5 lg:gap-7"
+      className="reveal flex flex-wrap justify-center items-center gap-6 lg:gap-9"
       style={{ transitionDelay: '0.2s' }}
     >
       {badges.map((b) => (
         <div
           key={b.src}
-          className="w-[72px] h-[72px] lg:w-[84px] lg:h-[84px] rounded-full flex items-center justify-center transition-transform duration-300 hover:-translate-y-1"
+          className="w-[94px] h-[94px] lg:w-[110px] lg:h-[110px] rounded-full flex items-center justify-center transition-transform duration-300 hover:-translate-y-1"
           style={{
             background: '#fff',
             border: '1px solid var(--line)',
